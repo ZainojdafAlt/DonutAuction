@@ -68,7 +68,7 @@ TYPE:
     # The decimal value for Wheat. Available options: Any decimal number
     WHEAT: 809.27
     # The decimal value for Beetroot. Available options: Any decimal number
-    BEETROOT: 40921.84
+    BEETROOT: 21544.66
     # The decimal value for Carrot. Available options: Any decimal number
     CARROT: 10375.61
     # The decimal value for Potato. Available options: Any decimal number
@@ -88,7 +88,7 @@ TYPE:
     # The decimal value for Sweet Berries. Available options: Any decimal number
     SWEET_BERRIES: 400.0
     # The decimal value for Sugar Cane. Available options: Any decimal number
-    SUGAR_CANE: 200.0
+    SUGAR_CANE: 544.72
     # The decimal value for Red Mushroom. Available options: Any decimal number
     RED_MUSHROOM: 14000.0
     # The decimal value for Brown Mushroom. Available options: Any decimal number
@@ -114,7 +114,7 @@ TYPE:
     # The decimal value for Nether Wart. Available options: Any decimal number
     NETHER_WART: 1493.38
     # The decimal value for Spruce Sapling. Available options: Any decimal number
-    SPRUCE_SAPLING: 12507.81
+    SPRUCE_SAPLING: 175.56
     # The decimal value for Twisting Vines. Available options: Any decimal number
     TWISTING_VINES: 5.0
     # The decimal value for Nether Sprouts. Available options: Any decimal number
@@ -122,13 +122,13 @@ TYPE:
     # The decimal value for Crimson Fungus. Available options: Any decimal number
     CRIMSON_FUNGUS: 2.0
     # The decimal value for Bone Meal. Available options: Any decimal number
-    BONE_MEAL: 171.0
+    BONE_MEAL: 117.75
     # The decimal value for Jungle Sapling. Available options: Any decimal number
     JUNGLE_SAPLING: 125078.12
     # The decimal value for Birch Sapling. Available options: Any decimal number
     BIRCH_SAPLING: 6212.12
     # The decimal value for Oak Sapling. Available options: Any decimal number
-    OAK_SAPLING: 12310.86
+    OAK_SAPLING: 165.62
     # The decimal value for Cherry Sapling. Available options: Any decimal number
     CHERRY_SAPLING: 3.0
     # The decimal value for Dark Oak Sapling. Available options: Any decimal number
@@ -170,9 +170,9 @@ TYPE:
     # The decimal value for Deepslate Coal Ore. Available options: Any decimal number
     DEEPSLATE_COAL_ORE: 46.0
     # The decimal value for Iron Ore. Available options: Any decimal number
-    IRON_ORE: 6465.67
+    IRON_ORE: 7383.59
     # The decimal value for Deepslate Iron Ore. Available options: Any decimal number
-    DEEPSLATE_IRON_ORE: 40.0
+    DEEPSLATE_IRON_ORE: 3963.19
     # The decimal value for Copper Ore. Available options: Any decimal number
     COPPER_ORE: 20.0
     # The decimal value for Deepslate Copper Ore. Available options: Any decimal number
@@ -188,7 +188,7 @@ TYPE:
     # The decimal value for Emerald Ore. Available options: Any decimal number
     EMERALD_ORE: 37000.0
     # The decimal value for Deepslate Emerald Ore. Available options: Any decimal number
-    DEEPSLATE_EMERALD_ORE: 50.0
+    DEEPSLATE_EMERALD_ORE: 1415288.28
     # The decimal value for Lapis Ore. Available options: Any decimal number
     LAPIS_ORE: 40599.5
     # The decimal value for Deepslate Lapis Ore. Available options: Any decimal number
@@ -204,7 +204,7 @@ TYPE:
     # The decimal value for Diamond Block. Available options: Any decimal number
     DIAMOND_BLOCK: 95000.0
     # The decimal value for Netherite Block. Available options: Any decimal number
-    NETHERITE_BLOCK: 360000000.0
+    NETHERITE_BLOCK: 181731636.78
     # The decimal value for Emerald Block. Available options: Any decimal number
     EMERALD_BLOCK: 29950.0
     # The decimal value for Redstone Block. Available options: Any decimal number
@@ -220,25 +220,25 @@ TYPE:
     # The decimal value for Charcoal. Available options: Any decimal number
     CHARCOAL: 287.59
     # The decimal value for Coal. Available options: Any decimal number
-    COAL: 265.94
+    COAL: 238.91
     # The decimal value for Raw Iron. Available options: Any decimal number
-    RAW_IRON: 40.0
+    RAW_IRON: 2584.05
     # The decimal value for Raw Gold. Available options: Any decimal number
     RAW_GOLD: 300.0
     # The decimal value for Diamond. Available options: Any decimal number
-    DIAMOND: 23098.08
+    DIAMOND: 21425.05
     # The decimal value for Quartz. Available options: Any decimal number
     QUARTZ: 7362.0
     # The decimal value for Raw Copper. Available options: Any decimal number
     RAW_COPPER: 30.0
     # The decimal value for Iron Ingot. Available options: Any decimal number
-    IRON_INGOT: 7347.59
+    IRON_INGOT: 5797.84
     # The decimal value for Copper Ingot. Available options: Any decimal number
     COPPER_INGOT: 979.38
     # The decimal value for Gold Ingot. Available options: Any decimal number
     GOLD_INGOT: 24350.0
     # The decimal value for Netherite Ingot. Available options: Any decimal number
-    NETHERITE_INGOT: 20064666.97
+    NETHERITE_INGOT: 20368099.23
     # The decimal value for Amethyst Cluster. Available options: Any decimal number
     AMETHYST_CLUSTER: 2000.0
     # The decimal value for Large Amethyst Bud. Available options: Any decimal number
@@ -258,9 +258,9 @@ TYPE:
     # The decimal value for Iron Nugget. Available options: Any decimal number
     IRON_NUGGET: 1228.3
     # The decimal value for Gold Nugget. Available options: Any decimal number
-    GOLD_NUGGET: 1153.84
+    GOLD_NUGGET: 5755.52
     # The decimal value for Ancient Debris. Available options: Any decimal number
-    ANCIENT_DEBRIS: 8000000.0
+    ANCIENT_DEBRIS: 9870770.23
     # The decimal value for Netherite Scrap. Available options: Any decimal number
     NETHERITE_SCRAP: 8000000.0
     # The decimal value for Glowstone Dust. Available options: Any decimal number
@@ -270,7 +270,7 @@ TYPE:
     # The decimal value for Brick. Available options: Any decimal number
     BRICK: 149179.69
     # The decimal value for Tuff Slab. Available options: Any decimal number
-    TUFF_SLAB: 4.0
+    TUFF_SLAB: 1601.12
     # The decimal value for Tuff Stairs. Available options: Any decimal number
     TUFF_STAIRS: 4.0
     # The decimal value for Chiseled Tuff. Available options: Any decimal number
@@ -338,7 +338,7 @@ TYPE:
     # The decimal value for Cooked Mutton. Available options: Any decimal number
     COOKED_MUTTON: 5519.16
     # The decimal value for Bone. Available options: Any decimal number
-    BONE: 380.89
+    BONE: 339.41
     # The decimal value for Snowball. Available options: Any decimal number
     SNOWBALL: 1031.25
     # The decimal value for Ink Sac. Available options: Any decimal number
@@ -366,11 +366,11 @@ TYPE:
     # The decimal value for Tide Armor Trim Smithing Template. Available options: Any decimal number
     TIDE_ARMOR_TRIM_SMITHING_TEMPLATE: 75.0
     # The decimal value for Totem Of Undying. Available options: Any decimal number
-    TOTEM_OF_UNDYING: 19629.0
+    TOTEM_OF_UNDYING: 16492.0
     # The decimal value for Emerald. Available options: Any decimal number
     EMERALD: 1728.08
     # The decimal value for Ghast Tear. Available options: Any decimal number
-    GHAST_TEAR: 6621.94
+    GHAST_TEAR: 5421.22
     # The decimal value for Gunpowder. Available options: Any decimal number
     GUNPOWDER: 699.22
     # The decimal value for Magma Cream. Available options: Any decimal number
@@ -392,9 +392,9 @@ TYPE:
   # Configuration section for Natural.
   NATURAL:
     # The decimal value for Oak Log. Available options: Any decimal number
-    OAK_LOG: 318.89
+    OAK_LOG: 966.28
     # The decimal value for Spruce Log. Available options: Any decimal number
-    SPRUCE_LOG: 161.52
+    SPRUCE_LOG: 243.14
     # The decimal value for Birch Log. Available options: Any decimal number
     BIRCH_LOG: 766.28
     # The decimal value for Jungle Log. Available options: Any decimal number
@@ -536,13 +536,13 @@ TYPE:
     # The decimal value for Verdant Froglight. Available options: Any decimal number
     VERDANT_FROGLIGHT: 3.0
     # The decimal value for Black Dye. Available options: Any decimal number
-    BLACK_DYE: 30.0
+    BLACK_DYE: 1369.11
     # The decimal value for Blue Dye. Available options: Any decimal number
-    BLUE_DYE: 1.0
+    BLUE_DYE: 3206.56
     # The decimal value for Brown Dye. Available options: Any decimal number
     BROWN_DYE: 1.0
     # The decimal value for Light Blue Dye. Available options: Any decimal number
-    LIGHT_BLUE_DYE: 3500.0
+    LIGHT_BLUE_DYE: 732.5
     # The decimal value for Gray Dye. Available options: Any decimal number
     GRAY_DYE: 909.41
     # The decimal value for Cyan Dye. Available options: Any decimal number
@@ -554,13 +554,13 @@ TYPE:
     # The decimal value for Yellow Dye. Available options: Any decimal number
     YELLOW_DYE: 421.09
     # The decimal value for White Dye. Available options: Any decimal number
-    WHITE_DYE: 1.0
+    WHITE_DYE: 432.89
     # The decimal value for Red Dye. Available options: Any decimal number
-    RED_DYE: 781.25
+    RED_DYE: 63.33
     # The decimal value for Purple Dye. Available options: Any decimal number
     PURPLE_DYE: 3125.0
     # The decimal value for Pink Dye. Available options: Any decimal number
-    PINK_DYE: 1132.81
+    PINK_DYE: 355.02
     # The decimal value for Orange Dye. Available options: Any decimal number
     ORANGE_DYE: 3515.62
     # The decimal value for Magenta Dye. Available options: Any decimal number
@@ -668,7 +668,7 @@ TYPE:
     # The decimal value for Diamond Chestplate. Available options: Any decimal number
     DIAMOND_CHESTPLATE: 51740.0
     # The decimal value for Diamond Leggings. Available options: Any decimal number
-    DIAMOND_LEGGINGS: 60000.0
+    DIAMOND_LEGGINGS: 62192.0
     # The decimal value for Diamond Boots. Available options: Any decimal number
     DIAMOND_BOOTS: 40426.0
     # The decimal value for Chainmail Helmet. Available options: Any decimal number
@@ -730,7 +730,7 @@ TYPE:
     # The decimal value for Golden Axe. Available options: Any decimal number
     GOLDEN_AXE: 125000.0
     # The decimal value for Golden Sword. Available options: Any decimal number
-    GOLDEN_SWORD: 51563.0
+    GOLDEN_SWORD: 25447.0
     # The decimal value for Golden Hoe. Available options: Any decimal number
     GOLDEN_HOE: 300000.0
     # The decimal value for Golden Helmet. Available options: Any decimal number
@@ -746,7 +746,7 @@ TYPE:
     # The decimal value for Crossbow. Available options: Any decimal number
     CROSSBOW: 7.5
     # The decimal value for Lead. Available options: Any decimal number
-    LEAD: 18224.25
+    LEAD: 2025.84
     # The decimal value for Compass. Available options: Any decimal number
     COMPASS: 35000.0
     # The decimal value for Recovery Compass. Available options: Any decimal number
@@ -758,7 +758,7 @@ TYPE:
     # The decimal value for Flint And Steel. Available options: Any decimal number
     FLINT_AND_STEEL: 9250.0
     # The decimal value for Elytra. Available options: Any decimal number
-    ELYTRA: 733976001.0
+    ELYTRA: 738430158.0
     # The decimal value for Firework Rocket. Available options: Any decimal number
     FIREWORK_ROCKET: 484.81
     # The decimal value for Clock. Available options: Any decimal number
@@ -806,9 +806,9 @@ TYPE:
     # The decimal value for Powder Snow Bucket. Available options: Any decimal number
     POWDER_SNOW_BUCKET: 5.0
     # The decimal value for Lava Bucket. Available options: Any decimal number
-    LAVA_BUCKET: 15516.0
+    LAVA_BUCKET: 13890.0
     # The decimal value for Water Bucket. Available options: Any decimal number
-    WATER_BUCKET: 9215.0
+    WATER_BUCKET: 8057.0
     # The decimal value for Sentry Armor Trim Smithing Template. Available options: Any decimal number
     SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE: 250.0
     # The decimal value for Vex Armor Trim Smithing Template. Available options: Any decimal number
@@ -938,9 +938,9 @@ TYPE:
     # The decimal value for Tadpole Bucket. Available options: Any decimal number
     TADPOLE_BUCKET: 150.0
     # The decimal value for Heart Of The Sea. Available options: Any decimal number
-    HEART_OF_THE_SEA: 465371.73
+    HEART_OF_THE_SEA: 284140.22
     # The decimal value for Name Tag. Available options: Any decimal number
-    NAME_TAG: 16936.0
+    NAME_TAG: 715.09
     # The decimal value for Nautilus Shell. Available options: Any decimal number
     NAUTILUS_SHELL: 100.0
     # The decimal value for Lily Pad. Available options: Any decimal number
@@ -1422,7 +1422,7 @@ TYPE:
     # The decimal value for Calcite. Available options: Any decimal number
     CALCITE: 4.0
     # The decimal value for Tuff. Available options: Any decimal number
-    TUFF: 4.0
+    TUFF: 96.45
     # The decimal value for Dripstone Block. Available options: Any decimal number
     DRIPSTONE_BLOCK: 6.0
     # The decimal value for Dirt. Available options: Any decimal number
@@ -1442,7 +1442,7 @@ TYPE:
     # The decimal value for Cobblestone. Available options: Any decimal number
     COBBLESTONE: 166.83
     # The decimal value for Oak Planks. Available options: Any decimal number
-    OAK_PLANKS: 241.66
+    OAK_PLANKS: 8069.34
     # The decimal value for Spruce Planks. Available options: Any decimal number
     SPRUCE_PLANKS: 218.75
     # The decimal value for Birch Planks. Available options: Any decimal number
@@ -1466,13 +1466,13 @@ TYPE:
     # The decimal value for Bamboo Mosaic. Available options: Any decimal number
     BAMBOO_MOSAIC: 1.0
     # The decimal value for Sand. Available options: Any decimal number
-    SAND: 826.28
+    SAND: 909.84
     # The decimal value for Suspicious Sand. Available options: Any decimal number
     SUSPICIOUS_SAND: 1.0
     # The decimal value for Suspicious Gravel. Available options: Any decimal number
     SUSPICIOUS_GRAVEL: 1.0
     # The decimal value for Red Sand. Available options: Any decimal number
-    RED_SAND: 814.34
+    RED_SAND: 812.56
     # The decimal value for Gravel. Available options: Any decimal number
     GRAVEL: 953.12
     # The decimal value for Coal Block. Available options: Any decimal number
@@ -1592,13 +1592,13 @@ TYPE:
     # The decimal value for Mangrove Wood. Available options: Any decimal number
     MANGROVE_WOOD: 6.0
     # The decimal value for Sponge. Available options: Any decimal number
-    SPONGE: 1721173.09
+    SPONGE: 1822705.92
     # The decimal value for Glass. Available options: Any decimal number
-    GLASS: 1214.5
+    GLASS: 7200.75
     # The decimal value for Tinted Glass. Available options: Any decimal number
     TINTED_GLASS: 20.0
     # The decimal value for Sandstone. Available options: Any decimal number
-    SANDSTONE: 2382.81
+    SANDSTONE: 96.75
     # The decimal value for Chiseled Sandstone. Available options: Any decimal number
     CHISELED_SANDSTONE: 4.5
     # The decimal value for Cut Sandstone. Available options: Any decimal number
@@ -1642,7 +1642,7 @@ TYPE:
     # The decimal value for Moss Carpet. Available options: Any decimal number
     MOSS_CARPET: 337.86
     # The decimal value for Moss Block. Available options: Any decimal number
-    MOSS_BLOCK: 31.83
+    MOSS_BLOCK: 160.14
     # The decimal value for Oak Slab. Available options: Any decimal number
     OAK_SLAB: 39.83
     # The decimal value for Spruce Slab. Available options: Any decimal number
@@ -1672,7 +1672,7 @@ TYPE:
     # The decimal value for Smooth Stone Slab. Available options: Any decimal number
     SMOOTH_STONE_SLAB: 4.0
     # The decimal value for Sandstone Slab. Available options: Any decimal number
-    SANDSTONE_SLAB: 1484.38
+    SANDSTONE_SLAB: 2816.12
     # The decimal value for Cut Sandstone Slab. Available options: Any decimal number
     CUT_SANDSTONE_SLAB: 5078.12
     # The decimal value for Petrified Oak Slab. Available options: Any decimal number
@@ -1716,9 +1716,9 @@ TYPE:
     # The decimal value for Chiseled Bookshelf. Available options: Any decimal number
     CHISELED_BOOKSHELF: 40.0
     # The decimal value for Mossy Cobblestone. Available options: Any decimal number
-    MOSSY_COBBLESTONE: 88.92
+    MOSSY_COBBLESTONE: 208.59
     # The decimal value for Obsidian. Available options: Any decimal number
-    OBSIDIAN: 1543.25
+    OBSIDIAN: 2952.44
     # The decimal value for Torch. Available options: Any decimal number
     TORCH: 382.81
     # The decimal value for End Rod. Available options: Any decimal number
@@ -1730,11 +1730,11 @@ TYPE:
     # The decimal value for Purpur Stairs. Available options: Any decimal number
     PURPUR_STAIRS: 132812.5
     # The decimal value for Chest. Available options: Any decimal number
-    CHEST: 2332.03
+    CHEST: 7188.52
     # The decimal value for Crafting Table. Available options: Any decimal number
     CRAFTING_TABLE: 6000.0
     # The decimal value for Furnace. Available options: Any decimal number
-    FURNACE: 164.25
+    FURNACE: 77.77
     # The decimal value for Ladder. Available options: Any decimal number
     LADDER: 20257.81
     # The decimal value for Cobblestone Stairs. Available options: Any decimal number
@@ -1790,7 +1790,7 @@ TYPE:
     # The decimal value for Soul Torch. Available options: Any decimal number
     SOUL_TORCH: 8.0
     # The decimal value for Glowstone. Available options: Any decimal number
-    GLOWSTONE: 2767.61
+    GLOWSTONE: 4065.28
     # The decimal value for Infested Stone. Available options: Any decimal number
     INFESTED_STONE: 4.0
     # The decimal value for Infested Cobblestone. Available options: Any decimal number
@@ -1904,7 +1904,7 @@ TYPE:
     # The decimal value for Beacon. Available options: Any decimal number
     BEACON: 210000.0
     # The decimal value for Anvil. Available options: Any decimal number
-    ANVIL: 50734.97
+    ANVIL: 36788.27
     # The decimal value for Chipped Anvil. Available options: Any decimal number
     CHIPPED_ANVIL: 45.0
     # The decimal value for Damaged Anvil. Available options: Any decimal number
@@ -2076,9 +2076,9 @@ TYPE:
     # The decimal value for Red Nether Bricks. Available options: Any decimal number
     RED_NETHER_BRICKS: 4.0
     # The decimal value for Bone Block. Available options: Any decimal number
-    BONE_BLOCK: 676.25
+    BONE_BLOCK: 813.39
     # The decimal value for Shulker Box. Available options: Any decimal number
-    SHULKER_BOX: 20299.84
+    SHULKER_BOX: 10280.02
     # The decimal value for White Shulker Box. Available options: Any decimal number
     WHITE_SHULKER_BOX: 85781.25
     # The decimal value for Orange Shulker Box. Available options: Any decimal number
@@ -2324,7 +2324,7 @@ TYPE:
     # The decimal value for Observer. Available options: Any decimal number
     OBSERVER: 15372.52
     # The decimal value for Hopper. Available options: Any decimal number
-    HOPPER: 11215.11
+    HOPPER: 12387.33
     # The decimal value for Dispenser. Available options: Any decimal number
     DISPENSER: 17500.0
     # The decimal value for Dropper. Available options: Any decimal number
@@ -2348,7 +2348,7 @@ TYPE:
     # The decimal value for Trapped Chest. Available options: Any decimal number
     TRAPPED_CHEST: 2956002.62
     # The decimal value for Tnt. Available options: Any decimal number
-    TNT: 9562.5
+    TNT: 4565.09
     # The decimal value for Redstone Lamp. Available options: Any decimal number
     REDSTONE_LAMP: 5312.5
     # The decimal value for Note Block. Available options: Any decimal number
@@ -2532,7 +2532,7 @@ TYPE:
     # The decimal value for Warped Fungus On A Stick. Available options: Any decimal number
     WARPED_FUNGUS_ON_A_STICK: 4.5
     # The decimal value for Oak Boat. Available options: Any decimal number
-    OAK_BOAT: 4.5
+    OAK_BOAT: 46071.0
     # The decimal value for Oak Chest Boat. Available options: Any decimal number
     OAK_CHEST_BOAT: 4.5
     # The decimal value for Spruce Boat. Available options: Any decimal number
@@ -2576,7 +2576,7 @@ TYPE:
     # The decimal value for Apple. Available options: Any decimal number
     APPLE: 4520.09
     # The decimal value for Stick. Available options: Any decimal number
-    STICK: 1012.47
+    STICK: 545.19
     # The decimal value for Mushroom Stem. Available options: Any decimal number
     MUSHROOM_STEM: 2.0
     # The decimal value for Bread. Available options: Any decimal number
@@ -2586,9 +2586,9 @@ TYPE:
     # The decimal value for Painting. Available options: Any decimal number
     PAINTING: 93999.5
     # The decimal value for Golden Apple. Available options: Any decimal number
-    GOLDEN_APPLE: 27813.36
+    GOLDEN_APPLE: 20550.05
     # The decimal value for Enchanted Golden Apple. Available options: Any decimal number
-    ENCHANTED_GOLDEN_APPLE: 3132001.91
+    ENCHANTED_GOLDEN_APPLE: 3037408.52
     # The decimal value for Oak Sign. Available options: Any decimal number
     OAK_SIGN: 9.0
     # The decimal value for Spruce Sign. Available options: Any decimal number
@@ -2636,9 +2636,9 @@ TYPE:
     # The decimal value for Dried Kelp Block. Available options: Any decimal number
     DRIED_KELP_BLOCK: 4500.0
     # The decimal value for Paper. Available options: Any decimal number
-    PAPER: 3859.38
+    PAPER: 482.34
     # The decimal value for Egg. Available options: Any decimal number
-    EGG: 1062.5
+    EGG: 3295.95
     # The decimal value for Sugar. Available options: Any decimal number
     SUGAR: 216.84
     # The decimal value for Cake. Available options: Any decimal number
@@ -2706,9 +2706,9 @@ TYPE:
     # The decimal value for Wind Charge. Available options: Any decimal number
     WIND_CHARGE: 3.0
     # The decimal value for Breeze Rod. Available options: Any decimal number
-    BREEZE_ROD: 6.0
+    BREEZE_ROD: 47236.67
     # The decimal value for Mace. Available options: Any decimal number
-    MACE: 8509642.7
+    MACE: 8697057.27
     # The decimal value for Item Frame. Available options: Any decimal number
     ITEM_FRAME: 29950.0
     # The decimal value for Flower Pot. Available options: Any decimal number
@@ -2774,7 +2774,7 @@ TYPE:
     # The decimal value for Black Banner. Available options: Any decimal number
     BLACK_BANNER: 50.0
     # The decimal value for End Crystal. Available options: Any decimal number
-    END_CRYSTAL: 12576.08
+    END_CRYSTAL: 20369.72
     # The decimal value for Popped Chorus Fruit. Available options: Any decimal number
     POPPED_CHORUS_FRUIT: 2187.78
     # The decimal value for Beetroot Soup. Available options: Any decimal number
@@ -2882,7 +2882,7 @@ TYPE:
     # The decimal value for Lodestone. Available options: Any decimal number
     LODESTONE: 100.0
     # The decimal value for Crying Obsidian. Available options: Any decimal number
-    CRYING_OBSIDIAN: 24363.73
+    CRYING_OBSIDIAN: 19979.77
     # The decimal value for Blackstone. Available options: Any decimal number
     BLACKSTONE: 4.0
     # The decimal value for Resin Block. Available options: Any decimal number
@@ -2896,7 +2896,7 @@ TYPE:
     # The decimal value for Blackstone Stairs. Available options: Any decimal number
     BLACKSTONE_STAIRS: 4.0
     # The decimal value for Gilded Blackstone. Available options: Any decimal number
-    GILDED_BLACKSTONE: 8667516.69
+    GILDED_BLACKSTONE: 8686898.42
     # The decimal value for Polished Blackstone. Available options: Any decimal number
     POLISHED_BLACKSTONE: 4140.62
     # The decimal value for Polished Blackstone Slab. Available options: Any decimal number
@@ -2914,7 +2914,7 @@ TYPE:
     # The decimal value for Cracked Polished Blackstone Bricks. Available options: Any decimal number
     CRACKED_POLISHED_BLACKSTONE_BRICKS: 4.0
     # The decimal value for Respawn Anchor. Available options: Any decimal number
-    RESPAWN_ANCHOR: 95159.17
+    RESPAWN_ANCHOR: 104015.52
     # The decimal value for Candle. Available options: Any decimal number
     CANDLE: 18.0
     # The decimal value for White Candle. Available options: Any decimal number
